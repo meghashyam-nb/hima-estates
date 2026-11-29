@@ -6,12 +6,19 @@ import Footer from '../components/Footer';
 import SearchBar from '../components/SearchBar';
 import PropertyCard from '../components/PropertyCard';
 import { properties, WHATSAPP, PHONE } from '../data/properties';
+import useSEO from '../lib/useSEO';
 
 export default function Home() {
   const [location, setLocation] = useState('Anywhere');
   const [range, setRange] = useState({ from: undefined, to: undefined });
   const [guests, setGuests] = useState(1);
   const routerLocation = useLocation();
+
+  useSEO({
+    title: 'HIMA ESTATES | Villas for Vacation Rental in Mangalore & Mysore',
+    description: 'Book handpicked villas for your vacation in Mangalore — beachside retreats, farmhouses and city luxury villas — plus a heritage villa in Mysore. Direct booking, best rates.',
+    canonical: 'https://www.himaestates.com/',
+  });
 
   useEffect(() => {
     if (routerLocation.hash) {
@@ -70,7 +77,7 @@ function Hero({ location, setLocation, range, setRange, guests, setGuests, onSea
           Whole homes, booked your way
         </h1>
         <p style={{ color: 'rgba(255,255,255,.9)', fontSize: 'clamp(14px, 2vw, 18px)', marginTop: 14, maxWidth: 480 }}>
-          Heritage villas and farm retreats across Karnataka — search dates, check guests, request to book in minutes.
+          Handpicked villas for vacation in Mangalore — beachside, farmhouse and city-luxury stays — plus a heritage villa in Mysore. Search dates, check guests, request to book in minutes.
         </p>
 
         <div style={{ marginTop: 36, width: '100%', maxWidth: 880 }}>
@@ -121,8 +128,8 @@ function About() {
     <section id="about" className="section-pad" style={{ padding: '64px 24px', background: 'var(--offwhite)' }}>
       <div style={{ maxWidth: 1280, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 56, alignItems: 'center' }} className="about-grid">
         <div style={{ position: 'relative', height: 420 }} className="about-collage">
-          <img src="/images/mysore/terrace.jpg" alt="Terrace" style={{ position: 'absolute', top: 0, left: 0, width: '78%', height: '82%', objectFit: 'cover', borderRadius: 16, boxShadow: '0 16px 40px rgba(0,0,0,.15)' }} />
-          <img src="/images/rajfarms/ext_1.jpg" alt="Farm" style={{ position: 'absolute', bottom: 0, right: 0, width: '58%', height: '52%', objectFit: 'cover', borderRadius: 16, border: '6px solid var(--offwhite)', boxShadow: '0 16px 40px rgba(0,0,0,.18)' }} />
+          <img src="/images/mysore/terrace.jpg" alt="Heritage villa terrace, Mysore" style={{ position: 'absolute', top: 0, left: 0, width: '78%', height: '82%', objectFit: 'cover', borderRadius: 16, boxShadow: '0 16px 40px rgba(0,0,0,.15)' }} />
+          <img src="/images/rajfarms/ext_1.jpg" alt="Vacation farmhouse villa, Mangalore" style={{ position: 'absolute', bottom: 0, right: 0, width: '58%', height: '52%', objectFit: 'cover', borderRadius: 16, border: '6px solid var(--offwhite)', boxShadow: '0 16px 40px rgba(0,0,0,.18)' }} />
         </div>
         <div>
           <h2 style={{ fontSize: 'clamp(26px, 3vw, 40px)', fontWeight: 800, lineHeight: 1.15 }}>This isn't just about real estate.</h2>
@@ -130,10 +137,10 @@ function About() {
             It's about finding a place that feels right. We started HIMA ESTATES because we believed travel deserved better — not hotel rooms and checkout times, but homes with soul.
           </p>
           <p style={{ color: 'var(--muted)', marginTop: 14, lineHeight: 1.8, fontSize: 15 }}>
-            Every property in our collection has been personally visited, lived in, and chosen because it moved us.
+            Our villas for vacation in Mangalore range from a quiet beachside retreat to spacious farmhouses and a city-luxury stay in Bejai, with a heritage villa in Mysore rounding out the collection. Every property has been personally visited, lived in, and chosen because it moved us.
           </p>
           <div style={{ display: 'flex', gap: 36, marginTop: 32, flexWrap: 'wrap' }} className="about-stats">
-            {[['4', 'Properties'], ['2', 'Cities'], ['100%', 'Private']].map(([n, l]) => (
+            {[[String(properties.length), 'Properties'], ['2', 'Cities'], ['100%', 'Private']].map(([n, l]) => (
               <div key={l}>
                 <div style={{ fontSize: 26, fontWeight: 800 }}>{n}</div>
                 <div style={{ fontSize: 12, color: 'var(--muted)', marginTop: 2 }}>{l}</div>

@@ -18,7 +18,7 @@ export default function PropertyCard({ p }) {
       onMouseLeave={() => { setHovered(false); setIdx(0); }}
     >
       <div className="prop-card-img">
-        <img src={previewImages[idx]} alt={p.name} />
+        <img src={previewImages[idx]} alt={`${p.name} — vacation villa in ${p.location}`} />
         <span className="prop-badge">{p.badge}</span>
 
         {hovered && previewImages.length > 1 && (
