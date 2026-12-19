@@ -120,7 +120,7 @@ export const properties = [
     subtitle: "Kulai, Mangalore",
     location: "Kulai, Mangalore, Karnataka",
     tagline: "Quiet Luxury, Less Than 1 km from the Beach",
-    price: 30000,
+    price: 40000,
     guests: 6, bedrooms: 3, bathrooms: 3,
     badge: "Beach Retreat",
     coverImage: "/images/lavillabeach/indoor.jpg",
