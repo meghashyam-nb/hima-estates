@@ -63,6 +63,7 @@ export default function BookingWidget({ property, blockedRanges = [] }) {
               selected={range}
               onSelect={(r) => setRange(r || { from: undefined, to: undefined })}
               disabled={disabledRanges}
+              excludeDisabled
             />
             <div style={{ fontSize: 12, color: 'var(--muted)', padding: '0 8px 4px' }}>Select check-in and check-out dates.</div>
           </div>
