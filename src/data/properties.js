@@ -5,9 +5,9 @@ export const EMAIL = "himaestates@gmail.com";
 // Manually maintained per-property blocked date ranges (no backend yet).
 // Each entry is an inclusive [from, to] pair in "YYYY-MM-DD" format.
 export const blockedDates = {
-  1: [],
+  1: [["2026-12-21", "2026-12-27"]], // Heritage Villa (Himalaya): booked Dec 21–28, checkout 28th
   2: [],
-  3: [],
+  3: [["2026-12-21", "2026-12-28"]], // Raj Retreat: Airbnb booking Dec 21–29, checkout 29th
   4: [],
   5: [],
 };
