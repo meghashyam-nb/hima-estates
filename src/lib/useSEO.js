@@ -38,6 +38,9 @@ export default function useSEO({ title, description, canonical, jsonLd }) {
 
     let script;
     if (jsonLd) {
+      // A villa page served from build/villas/<slug>.html already carries this
+      // villa's JSON-LD (scripts/prerender-villas.js); drop it so there's one copy.
+      document.querySelectorAll('script[data-prerendered]').forEach((el) => el.remove());
       script = document.createElement('script');
       script.type = 'application/ld+json';
       script.text = JSON.stringify(jsonLd);
