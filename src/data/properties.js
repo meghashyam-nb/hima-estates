@@ -55,7 +55,7 @@ export const properties = [
       "/images/rajfarms/ext_4.jpg","/images/rajfarms/ground_common_area_1.jpg","/images/rajfarms/ground_common_area_2.jpg",
       "/images/rajfarms/floor_1_common_area.jpg","/images/rajfarms/bed_1_1.jpg","/images/rajfarms/bed_1_2.jpg",
       "/images/rajfarms/bed_2_1.jpg","/images/rajfarms/bed_2_2.jpg","/images/rajfarms/bath_1_1.jpg",
-      "/images/rajfarms/dining_1.jpg","/images/rajfarms/balcony_1.jpg","/images/rajfarms/stairs.jpg"
+      "/images/rajfarms/dining_1.jpg","/images/rajfarms/balcony_1.jpg","/images/rajfarms/stairs.JPG"
     ],
     description: `Nestled in the lush farmlands near Mangalore, this peaceful retreat offers a unique blend of rural charm and modern comfort. Experience authentic coastal Karnataka culture while enjoying all contemporary amenities.\n\nThe property sits on agricultural land surrounded by fruitful farms, providing a serene escape from city life. With spacious common areas, balconies overlooking the countryside, and a unique farm-to-table culinary experience, this is more than just a stay—it's an immersion in nature.\n\nPerfect for families, small groups, or anyone seeking tranquility in a beautiful rural setting.`,
     highlights: ["Surrounded by active farmlands","Authentic coastal Karnataka experience","Farm-to-table dining available","Peaceful rural setting","Modern amenities"],
