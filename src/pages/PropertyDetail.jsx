@@ -37,7 +37,7 @@ export default function PropertyDetail() {
 
   useSEO(property ? {
     title: `${property.name} — Villa for Vacation Rental in ${property.subtitle} | HIMA ESTATES`,
-    description: `Book ${property.name} in ${property.subtitle}, sleeps ${property.guests} across ${property.bedrooms} bedrooms. ${property.tagline || ''} From ₹${property.price.toLocaleString()}/night — direct booking, best rates.`,
+    description: `Book ${property.name} in ${property.subtitle}, sleeps ${property.guests} across ${property.bedrooms} bedrooms. ${property.tagline ? `${property.tagline}. ` : ''}From ₹${property.price.toLocaleString()}/night — direct booking, best rates.`,
     canonical: `https://www.himaestates.com/villas/${property.slug}`,
     jsonLd,
   } : {});
